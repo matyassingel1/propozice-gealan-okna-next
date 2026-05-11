@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[99428,["/propozice-gealan-okna-next/_next/static/chunks/0reqkk0chkiqw.js","/propozice-gealan-okna-next/_next/static/chunks/0q55wtfj2m4lc.js"],"default"]
+3:I[12703,["/propozice-gealan-okna-next/_next/static/chunks/0reqkk0chkiqw.js","/propozice-gealan-okna-next/_next/static/chunks/0q55wtfj2m4lc.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"mzdFA4DnEhGMCJ-EUDuvt"}

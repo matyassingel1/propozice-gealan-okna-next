@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[63501,["/propozice-gealan-okna-next/_next/static/chunks/0reqkk0chkiqw.js","/propozice-gealan-okna-next/_next/static/chunks/0q55wtfj2m4lc.js"],"ViewportBoundary"]
+3:I[63501,["/propozice-gealan-okna-next/_next/static/chunks/0reqkk0chkiqw.js","/propozice-gealan-okna-next/_next/static/chunks/0q55wtfj2m4lc.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"QELLAN — Plastová okna GEALAN | Třebíč, Moravské Budějovice"}],["$","meta","1",{"name":"description","content":"QELLAN s.r.o. vyrábí plastová okna a dveře z německých profilů GEALAN s kováním MACO a skly AGC. Výroba v Moravských Budějovicích, sídlo Třebíč. Od roku 1995."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"mzdFA4DnEhGMCJ-EUDuvt"}
